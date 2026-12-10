@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/bp3456/leetcode4000/tree/main/0125-valid-palindrome/) | Easy |
+| [0283-move-zeroes](https://github.com/bp3456/leetcode4000/tree/main/0283-move-zeroes/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -14,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0283-move-zeroes](https://github.com/bp3456/leetcode4000/tree/main/0283-move-zeroes/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/bp3456/leetcode4000/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/bp3456/leetcode4000/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Matrix
